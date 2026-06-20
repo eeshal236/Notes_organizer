@@ -1,0 +1,7 @@
+IMPORTANT : Complete Python homeworks
+TO DO : Revise file Handling
+NOTES : read(n) previews characters
+IMPORTANT : Submit Assignment Today
+SKIP : This Line is not needed
+NOTES : readlines(n) stores lines in a file
+TO DO : Practice loops with files

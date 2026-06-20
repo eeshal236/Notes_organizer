@@ -1,0 +1,4 @@
+IMPORTANT : Complete Python homeworks
+TO DO : Revise file Handling
+IMPORTANT : Submit Assignment Today
+TO DO : Practice loops with files
